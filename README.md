@@ -2,6 +2,8 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
+![The 6x10 RGB WS2812 matrix running the rainbow demo on a XIAO nRF54L15](docs/images/rainbow-demo.jpg)
+
 Open-source examples and documentation for driving the **Seeed Studio 6x10 RGB
 Matrix for XIAO** (60 WS2812 LEDs) from a **Seeed Studio XIAO nRF54L15 / nRF54L15
 Sense** using **Zephyr / the nRF Connect SDK**.
