@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="380" viewBox="0 0 760 380" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <rect width="760" height="380" fill="#ffffff"/>
+  <text x="380" y="32" text-anchor="middle" font-size="18" font-weight="bold" fill="#222">6x10 RGB WS2812 Matrix &#8212; XIAO nRF54L15 wiring</text>
+
+  <!-- Wires (drawn first so the boards sit on top of the endpoints) -->
+  <line x1="260" y1="155" x2="510" y2="155" stroke="#d23b3b" stroke-width="4"/>
+  <line x1="260" y1="200" x2="510" y2="200" stroke="#555555" stroke-width="4"/>
+  <line x1="260" y1="245" x2="510" y2="245" stroke="#e08a1e" stroke-width="4"/>
+
+  <text x="385" y="147" text-anchor="middle" font-size="12" fill="#d23b3b">5&#160;V or battery</text>
+  <text x="385" y="192" text-anchor="middle" font-size="12" fill="#555555">GND (common)</text>
+  <text x="385" y="237" text-anchor="middle" font-size="12" fill="#b96a12">DATA &#8212; 800&#160;kHz</text>
+
+  <!-- XIAO board -->
+  <rect x="130" y="120" width="130" height="160" rx="10" fill="#e8eef7" stroke="#3b5b92" stroke-width="2"/>
+  <text x="195" y="112" text-anchor="middle" font-size="14" font-weight="bold" fill="#3b5b92">XIAO nRF54L15</text>
+
+  <text x="250" y="159" text-anchor="end" font-size="13" font-weight="bold" fill="#28406b">5V</text>
+  <text x="250" y="204" text-anchor="end" font-size="13" font-weight="bold" fill="#28406b">GND</text>
+  <text x="250" y="249" text-anchor="end" font-size="13" font-weight="bold" fill="#28406b">D0 / A0</text>
+
+  <circle cx="260" cy="155" r="5" fill="#d23b3b" stroke="#7a1f1f" stroke-width="1"/>
+  <circle cx="260" cy="200" r="5" fill="#555555" stroke="#222222" stroke-width="1"/>
+  <circle cx="260" cy="245" r="5" fill="#e08a1e" stroke="#8a530c" stroke-width="1"/>
+
+  <!-- Matrix board -->
+  <rect x="510" y="110" width="140" height="180" rx="10" fill="#1b1b22" stroke="#444444" stroke-width="2"/>
+  <text x="580" y="102" text-anchor="middle" font-size="14" font-weight="bold" fill="#333333">6x10 RGB Matrix</text>
+
+  <text x="520" y="159" text-anchor="start" font-size="13" font-weight="bold" fill="#f2f2f2">VCC</text>
+  <text x="520" y="204" text-anchor="start" font-size="13" font-weight="bold" fill="#f2f2f2">GND</text>
+  <text x="520" y="249" text-anchor="start" font-size="13" font-weight="bold" fill="#f2f2f2">DIN</text>
+
+  <circle cx="510" cy="155" r="5" fill="#d23b3b" stroke="#7a1f1f" stroke-width="1"/>
+  <circle cx="510" cy="200" r="5" fill="#555555" stroke="#cccccc" stroke-width="1"/>
+  <circle cx="510" cy="245" r="5" fill="#e08a1e" stroke="#8a530c" stroke-width="1"/>
+
+  <text x="380" y="345" text-anchor="middle" font-size="12" fill="#555555">XIAO D0 / A0 = P1.04 (gpio1 pin 4) &#183; power from 5&#160;V, a battery, or 3.3&#160;V &#183; a common ground is required</text>
+</svg>

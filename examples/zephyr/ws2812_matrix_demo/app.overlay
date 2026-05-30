@@ -1,0 +1,17 @@
+/*
+ * Data line for the matrix: XIAO D0 / A0 == P1.04 == gpio1 pin 4.
+ *
+ * The driver uses this node only to configure the pin once at boot; the timed
+ * waveform writes the GPIO registers directly. If you change this, also update
+ * the port/pin constants in src/ws2812_matrix.c.
+ *
+ * SPDX-License-Identifier: MIT
+ */
+
+#include <zephyr/dt-bindings/gpio/gpio.h>
+
+/ {
+	zephyr,user {
+		matrix-din-gpios = <&gpio1 4 GPIO_ACTIVE_HIGH>;
+	};
+};

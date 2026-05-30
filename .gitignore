@@ -1,0 +1,11 @@
+# Zephyr / nRF Connect SDK build output
+build/
+build*/
+*.hex
+*.bin
+*.elf
+
+# Editor / OS cruft
+.vscode/
+.DS_Store
+Thumbs.db
