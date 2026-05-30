@@ -13,7 +13,8 @@ is almost nothing out there about driving this panel from Zephyr on the
 nRF54L15 — and the parts that bite you (the stock WS2812 SPI driver not lighting
 the panel, the exact pixel wiring, first-pixel corruption, flicker, dim pixels)
 are undocumented. This repo fills that gap with a small, reusable bit-bang
-driver and a write-up of every issue and fix.
+driver that handles those quirks — each one is explained in the driver's source
+comments — plus a runnable demo gallery and hardware/pixel-mapping docs.
 
 > **Status:** community resource, reverse-engineered from a working build. The
 > pixel mapping in particular was determined empirically — corrections via
