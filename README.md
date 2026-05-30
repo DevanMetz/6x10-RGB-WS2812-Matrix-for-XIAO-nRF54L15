@@ -104,7 +104,8 @@ They all use the same little driver (`ws2812_matrix.c` / `.h`). See
 
 - [Seeed Studio 6x10 RGB Matrix for XIAO product page](https://www.seeedstudio.com/6x10-RGB-MATRIX-for-XIAO-p-5771.html)
 - [Seeed wiki: Getting Started with 6x10 RGB MATRIX for XIAO](https://wiki.seeedstudio.com/rgb_matrix_for_xiao/)
-- [Seeed Studio XIAO nRF54L15](https://www.seeedstudio.com/) (Sense variant adds an IMU)
+- [Seeed Studio XIAO nRF54L15 product page](https://www.seeedstudio.com/XIAO-nRF54L15-p-6493.html) (Sense variant adds an IMU)
+- [Seeed wiki: XIAO nRF54L15 Sense getting started](https://wiki.seeedstudio.com/xiao_nrf54l15_sense_getting_started/)
 
 ## Contributing
 
